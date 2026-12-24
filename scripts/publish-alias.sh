@@ -9,7 +9,7 @@
 # Call it only for a version that has just been published under the scoped name; it does not verify that itself.
 #
 # Usage:
-#   scripts/publish-alias.sh              # CI: auth comes from NPM_TOKEN
+#   scripts/publish-alias.sh              # CI: npm authenticates through trusted publishing (OIDC)
 #   scripts/publish-alias.sh --otp=123456 # local: account has 2FA on writes
 
 set -euo pipefail

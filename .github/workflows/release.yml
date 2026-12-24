@@ -7,10 +7,13 @@ on:
       - main
   workflow_dispatch:
 
+# No stored credential takes part in a release. GITHUB_TOKEN does everything on the GitHub side, and npm publishes through trusted publishing: each of the six packages names this repository and this workflow file as its trusted publisher on npmjs.com, so renaming release.yml breaks publishing until they are updated.
 permissions:
-  # Dispatches the Docs workflow after a release.
+  # Dispatches Test CI on the release commit, and the Docs workflow after a release.
   actions: write
   contents: write
+  # Lets npm exchange this job's OIDC token for a short-lived publish token.
+  id-token: write
   issues: write
   pull-requests: write
 
@@ -26,33 +29,12 @@ jobs:
     name: Release
     runs-on: ubuntu-latest
     steps:
-      # A missing RELEASE_TOKEN would otherwise surface as a rejected push twelve minutes into the job, or as a checkout that quietly falls back to anonymous access. Name it here instead.
-      - name: RELEASE_TOKEN is set
-        run: |
-          if [ -z "${RELEASE_TOKEN}" ]; then
-            echo "::error::RELEASE_TOKEN is not set. semantic-release pushes the release commit to main, which is protected, so it needs a token belonging to a repository administrator — GITHUB_TOKEN cannot bypass the required status check. Create a fine-grained PAT scoped to this repository with contents, issues and pull-requests write, and store it as the RELEASE_TOKEN secret."
-            exit 1
-          fi
-        env:
-          RELEASE_TOKEN: ${{ secrets.RELEASE_TOKEN }}
-
-      # The token is on checkout, not only on the release step, because that is what actually signs the
-      # push. semantic-release tries a plain `git push --dry-run` to the repository URL first and, when
-      # that succeeds, pushes with no credentials of its own — so it inherits whatever actions/checkout
-      # persisted, and GITHUB_TOKEN in the release step's env would never be consulted.
+      # semantic-release pushes with the credentials checkout persists, which are GITHUB_TOKEN's. main requires the `test` check and GITHUB_TOKEN cannot bypass it, so scripts/release/verified-git.cjs runs that check on the release commit from a temporary branch and pushes to main once it has passed.
       #
-      # It has to be a PAT because main requires the `test` check: GITHUB_TOKEN is not an administrator
-      # and cannot bypass a required status check, while `enforce_admins` is deliberately off, so an
-      # administrator's token can. A repository-level ruleset cannot solve this instead — GitHub rejects
-      # the GitHub Actions app as a bypass actor there ("must be part of the ruleset source or owner
-      # organization").
-      #
-      # Unlike GITHUB_TOKEN, a PAT's pushes do trigger workflows, which makes the `[skip ci]` in
-      # semantic-release's commit message load-bearing: without it every release would start another one.
+      # GITHUB_TOKEN's pushes start no workflows, so the release commit cannot start another release. The `[skip ci]` in its message says the same thing and keeps holding if the commit is ever pushed with another credential.
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           fetch-depth: 0
-          token: ${{ secrets.RELEASE_TOKEN }}
 
       - uses: pnpm/action-setup@ea17c68df8912ef543352723c149a84f56e3d413 # v6.1.0
 
@@ -101,8 +83,7 @@ jobs:
           pnpm run release
           echo "version_after=$(node -p "require('./package.json').version")" >> "$GITHUB_OUTPUT"
         env:
-          GITHUB_TOKEN: ${{ secrets.RELEASE_TOKEN }}
-          NPM_TOKEN: ${{ secrets.NPM_TOKEN }}
+          GITHUB_TOKEN: ${{ github.token }}
 
       # This repository was forked from lobehub/lobe-icons and its v5.x tags are still ancestors of
       # main, so the highest tag reachable from HEAD is v5.18.0 rather than anything on this project's
@@ -135,7 +116,7 @@ jobs:
             fi
           done
 
-      # The release commit carries [skip ci], so its push does not run Docs, and the site keeps the version it was built with: v1.20.0 stayed on the page after v1.21.0 shipped. Docs used to listen for the published release instead, but that run's ref is the tag, which the github-pages environment does not allow to deploy, so it failed every time. A dispatch runs on main, which the environment allows, and builds main as the release left it. GITHUB_TOKEN may start a workflow_dispatch run, unlike most events it raises.
+      # The release commit is pushed with GITHUB_TOKEN and carries [skip ci], so its push does not run Docs, and the site keeps the version it was built with: v1.20.0 stayed on the page after v1.21.0 shipped. Docs used to listen for the published release instead, but that run's ref is the tag, which the github-pages environment does not allow to deploy, so it failed every time. A dispatch runs on main, which the environment allows, and builds main as the release left it. GITHUB_TOKEN may start a workflow_dispatch run, unlike most events it raises.
       - name: Deploy the site at the released version
         if: steps.release.outputs.version_before != steps.release.outputs.version_after
         run: gh workflow run docs.yml --ref main
@@ -181,16 +162,8 @@ jobs:
 
       - name: Publish unscoped alias
         if: ${{ !cancelled() && steps.primary.outputs.published == 'true' }}
-        run: |
-          echo "//registry.npmjs.org/:_authToken=${NPM_TOKEN}" > "$HOME/.npmrc"
-          scripts/publish-alias.sh
-        env:
-          NPM_TOKEN: ${{ secrets.NPM_TOKEN }}
+        run: scripts/publish-alias.sh
 
       - name: Publish static asset packages
         if: ${{ !cancelled() && steps.primary.outputs.published == 'true' }}
-        run: |
-          echo "//registry.npmjs.org/:_authToken=${NPM_TOKEN}" > "$HOME/.npmrc"
-          scripts/publish-static.sh
-        env:
-          NPM_TOKEN: ${{ secrets.NPM_TOKEN }}
+        run: scripts/publish-static.sh
