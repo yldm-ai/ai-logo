@@ -29,6 +29,7 @@ import MetaAI from "@/MetaAI";
 import Microsoft from "@/Microsoft";
 import N8n from "@/N8n";
 import Notion from "@/Notion";
+import NSGoBot from "@/NSGoBot";
 import OpenAI from "@/OpenAI";
 import OpenClaw from "@/OpenClaw";
 import OpenCode from "@/OpenCode";
@@ -91,6 +92,7 @@ export const agentMappings: AgentMapping[] = [
     ],
   },
   { Icon: HermesAgent, keywords: ["hermes"] },
+  { Icon: NSGoBot, keywords: ["nsgo-bot", "nsgobot"] },
   { Icon: Manus, keywords: ["manus"] },
   { Icon: CherryStudio, keywords: ["cherry-studio", "cherrystudio"] },
   { Icon: Cursor, keywords: ["cursor"] },
