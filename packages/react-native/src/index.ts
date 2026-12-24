@@ -1088,6 +1088,7 @@ export { default as NovelAI, type CompoundedIcon as NovelAIProps } from "./icons
 export { default as Novita, type CompoundedIcon as NovitaProps } from "./icons/Novita";
 export { default as NPLCloud, type CompoundedIcon as NPLCloudProps } from "./icons/NPLCloud";
 export { default as Npm, type CompoundedIcon as NpmProps } from "./icons/Npm";
+export { default as NSGoBot, type CompoundedIcon as NSGoBotProps } from "./icons/NSGoBot";
 export { default as NuGet, type CompoundedIcon as NuGetProps } from "./icons/NuGet";
 export { default as NumPy, type CompoundedIcon as NumPyProps } from "./icons/NumPy";
 export { default as Nuxt, type CompoundedIcon as NuxtProps } from "./icons/Nuxt";

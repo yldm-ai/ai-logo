@@ -15222,6 +15222,25 @@
     "title": "npm"
   },
   {
+    "color": "#0fb07f",
+    "desc": "https://nsgo.dev",
+    "docsUrl": "ns-go-bot",
+    "fullTitle": "NSGo Bot",
+    "group": "application",
+    "id": "NSGoBot",
+    "param": {
+      "hasAvatar": true,
+      "hasBrand": false,
+      "hasBrandColor": false,
+      "hasColor": true,
+      "hasCombine": false,
+      "hasText": false,
+      "hasTextCn": false,
+      "hasTextColor": false
+    },
+    "title": "NSGo Bot"
+  },
+  {
     "color": "#004880",
     "desc": "https://www.nuget.org",
     "docsUrl": "nu-get",
