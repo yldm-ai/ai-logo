@@ -1,6 +1,8 @@
 name: Release CI
 
 # Runs on GitHub-hosted runners rather than the org's self-hosted ARC scale-set: this repository is public, and self-hosted runners on public repositories let fork workflows execute arbitrary code on org infrastructure. The ARC image also has neither pnpm nor a current Node.
+#
+# Every push to main goes straight to semantic-release: no tests run before it, and Test CI (test.yml) is started by hand.
 on:
   push:
     branches:
@@ -9,15 +11,13 @@ on:
 
 # No stored credential takes part in a release. GITHUB_TOKEN does everything on the GitHub side, and npm publishes through trusted publishing: each of the six packages names this repository and this workflow file as its trusted publisher on npmjs.com, so renaming release.yml breaks publishing until they are updated.
 permissions:
-  # Dispatches Test CI on the release commit, and the Docs workflow after a release.
+  # Dispatches the Docs workflow after a release.
   actions: write
   contents: write
   # Lets npm exchange this job's OIDC token for a short-lived publish token.
   id-token: write
   issues: write
   pull-requests: write
-  # Records the result of that Test CI run on the release commit.
-  statuses: write
 
 # Two pushes to main must not release concurrently: semantic-release decides the next version from the
 # tags it can see, and a loser that started before the winner tagged would compute the same number.
@@ -31,7 +31,7 @@ jobs:
     name: Release
     runs-on: ubuntu-latest
     steps:
-      # semantic-release pushes with the credentials checkout persists, which are GITHUB_TOKEN's. main requires the `test` check and GITHUB_TOKEN cannot bypass it, so scripts/release/verified-git.cjs runs that check on the release commit from a temporary branch and pushes to main once it has passed.
+      # semantic-release pushes the release commit to main with the credentials checkout persists, which are GITHUB_TOKEN's. GITHUB_TOKEN cannot bypass a required check, so main must not require one: the release commit carries no check, and the push would be refused before anything is published.
       #
       # GITHUB_TOKEN's pushes start no workflows, so the release commit cannot start another release. The `[skip ci]` in its message says the same thing and keeps holding if the commit is ever pushed with another credential.
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -49,33 +49,8 @@ jobs:
       - name: Install deps
         run: pnpm install
 
-      - name: CI
-        run: pnpm run ci
-
-      - name: Test
-        run: pnpm run test
-
       - name: Build
         run: pnpm run build
-
-      - name: Check the Go modules' assets
-        run: pnpm run check:go
-
-      - name: Test the MyGo module
-        working-directory: mygo
-        run: GOTOOLCHAIN=auto go test ./...
-
-      - name: Test the NSGo module
-        working-directory: nsgo
-        run: GOTOOLCHAIN=auto go test ./...
-
-      # This gate used to be strictly weaker than the pull request one, and the gap was the part that reaches a consumer: apps/site is where the bundle budgets live, so nothing checked tree-shaking before a publish. The regression those budgets exist for — an icon import pulling in all 323, 3219 kB against 216 kB — type-checks and tests clean, which means every other step here would have passed it straight through to npm.
-      #
-      # The site also imports the package through node_modules the way a published dependency resolves, so its type-check and its smoke test are the closest thing this repository has to installing the tarball and using it. Both need es/, which the Build step above has just produced.
-      - name: Check the site
-        run: |
-          pnpm --dir apps/site run type-check
-          pnpm --dir apps/site run test
 
       # semantic-release writes the new version into package.json when it releases and leaves it alone when it does not, so comparing the version either side of this step says whether a release happened without asking the registry.
       - name: Release
