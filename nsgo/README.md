@@ -5,7 +5,7 @@ The Go module for using [AI Logo](https://ailogo.yldm.ai) marks in [NSGo](https:
 ## Install
 
 ```bash
-go get github.com/yldm-tech/ai-logo/nsgo
+go get github.com/yldm-ai/ai-logo/nsgo
 ```
 
 The module follows the AI Logo release line. NSGo has no tagged releases yet, so this module pins an `nsgo` pseudo-version; your app's `go.mod` resolves to whichever is newer, yours or this one.
@@ -19,7 +19,7 @@ import (
 	"github.com/nsgo-dev/nsgo"
 	"github.com/nsgo-dev/nsgo/core"
 	"github.com/nsgo-dev/nsgo/ui"
-	ailogo "github.com/yldm-tech/ai-logo/nsgo"
+	ailogo "github.com/yldm-ai/ai-logo/nsgo"
 )
 
 func Root(cx *core.Scope) core.Node {
@@ -52,7 +52,7 @@ Available vector variants are `Mono`, `Color`, `Text`, `TextColor`, `TextCn`, `B
 The optional [`avatar`](./avatar) subpackage contains the rendered WebP avatars and is kept separate so vector-only apps do not embed the avatar archive.
 
 ```bash
-go get github.com/yldm-tech/ai-logo/nsgo/avatar
+go get github.com/yldm-ai/ai-logo/nsgo/avatar
 ```
 
 ```go

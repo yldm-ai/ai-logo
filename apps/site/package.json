@@ -2,7 +2,7 @@
   "name": "@ai-logo/site",
   "version": "0.0.0",
   "private": true,
-  "description": "The site at ailogo.yldm.ai. It imports @yldm-tech/ai-logo the way a published dependency resolves rather than through the repo's source aliases, so it doubles as the consumer smoke test.",
+  "description": "The site at ailogo.yldm.ai. It imports @yldm-ai/ai-logo the way a published dependency resolves rather than through the repo's source aliases, so it doubles as the consumer smoke test.",
   "scripts": {
     "build": "vp build && tsx scripts/prerender.tsx",
     "dev": "vp dev",
@@ -12,7 +12,7 @@
     "type-check": "tsgo --noEmit"
   },
   "dependencies": {
-    "@yldm-tech/ai-logo": "workspace:*",
+    "@yldm-ai/ai-logo": "workspace:*",
     "i18next": "^26.4.2",
     "i18next-browser-languagedetector": "^8.2.1",
     "motion": "^13.2.0",

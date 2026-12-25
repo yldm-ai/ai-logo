@@ -10,7 +10,7 @@ import { getLobeIconCDN } from "../src/features/getLobeIconCDN";
 describe("getLobeIconCDN", () => {
   it("defaults to the GitHub host, png, colour, light", () => {
     expect(getLobeIconCDN("OpenAI")).toBe(
-      "https://raw.githubusercontent.com/yldm-tech/ai-logo/refs/heads/main/packages/static-png/light/openai-color.png",
+      "https://raw.githubusercontent.com/yldm-ai/ai-logo/refs/heads/main/packages/static-png/light/openai-color.png",
     );
   });
 
@@ -18,15 +18,15 @@ describe("getLobeIconCDN", () => {
     const url = getLobeIconCDN("OpenAI", { cdn });
 
     expect(url).not.toContain("lobehub");
-    expect(url).toMatch(/yldm-tech/);
+    expect(url).toMatch(/yldm-ai/);
   });
 
   it("points the npm-backed hosts at the package the release workflow publishes", () => {
     expect(getLobeIconCDN("OpenAI", { cdn: "unpkg", format: "svg" })).toBe(
-      "https://unpkg.com/@yldm-tech/ai-logo-static-svg@latest/icons/openai-color.svg",
+      "https://unpkg.com/@yldm-ai/ai-logo-static-svg@latest/icons/openai-color.svg",
     );
     expect(getLobeIconCDN("OpenAI", { cdn: "aliyun", format: "svg" })).toBe(
-      "https://registry.npmmirror.com/@yldm-tech/ai-logo-static-svg/latest/files/icons/openai-color.svg",
+      "https://registry.npmmirror.com/@yldm-ai/ai-logo-static-svg/latest/files/icons/openai-color.svg",
     );
   });
 

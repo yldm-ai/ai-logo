@@ -1,7 +1,7 @@
 {
   "name": "ai-logo",
   "version": "0.0.0",
-  "description": "Alias for @yldm-tech/ai-logo — re-exports it in full, so either name can be installed",
+  "description": "Alias for @yldm-ai/ai-logo — re-exports it in full, so either name can be installed",
   "keywords": [
     "ai icons",
     "ai logo",
@@ -15,7 +15,7 @@
     "url": "https://github.com/yldm-ai/ai-logo/issues/new"
   },
   "license": "MIT",
-  "author": "yldm-tech",
+  "author": "yldm-ai",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/yldm-ai/ai-logo.git"
@@ -33,6 +33,6 @@
     "registry": "https://registry.npmjs.org/"
   },
   "dependencies": {
-    "@yldm-tech/ai-logo": "workspace:*"
+    "@yldm-ai/ai-logo": "workspace:*"
   }
 }

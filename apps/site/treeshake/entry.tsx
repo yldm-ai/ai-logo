@@ -1,4 +1,4 @@
-import { OpenAI } from "@yldm-tech/ai-logo";
+import { OpenAI } from "@yldm-ai/ai-logo";
 
 import { renderToStaticMarkup } from "react-dom/server";
 

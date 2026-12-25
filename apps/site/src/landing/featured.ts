@@ -78,7 +78,7 @@ import {
   YouTube,
   Zapier,
   Zhipu,
-} from "@yldm-tech/ai-logo";
+} from "@yldm-ai/ai-logo";
 
 import { type CompoundIcon, entries, type IconEntry, preferred } from "../registry";
 

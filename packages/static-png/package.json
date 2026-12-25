@@ -1,5 +1,5 @@
 {
-  "name": "@yldm-tech/ai-logo-static-png",
+  "name": "@yldm-ai/ai-logo-static-png",
   "version": "0.0.0",
   "description": "Popular AI / LLM Model Brand SVG Logo and Icon Collection",
   "keywords": [
@@ -14,7 +14,7 @@
     "url": "https://github.com/yldm-ai/ai-logo/issues/new"
   },
   "license": "MIT",
-  "author": "yldm-tech",
+  "author": "yldm-ai",
   "contributors": [
     "LobeHub <i@lobehub.com> (original author of lobehub/lobe-icons)"
   ],

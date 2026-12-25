@@ -13,8 +13,8 @@
     "types": ["vitest/globals"],
     "paths": {
       "@/*": ["./src/*"],
-      "@yldm-tech/ai-logo": ["./src"],
-      "@yldm-tech/ai-logo/*": ["./src/*"]
+      "@yldm-ai/ai-logo": ["./src"],
+      "@yldm-ai/ai-logo/*": ["./src/*"]
     }
   },
   "exclude": [".react-router"],

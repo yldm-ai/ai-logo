@@ -1,10 +1,10 @@
-# @yldm-tech/ai-logo-static-png
+# @yldm-ai/ai-logo-static-png
 
 `Static PNG`
 
 Popular AI / LLM model brand logos as static PNG files. Browse them all at [ailogo.yldm.ai](https://ailogo.yldm.ai).
 
-This package carries only the rendered assets — one directory, no code. For the React components see [`@yldm-tech/ai-logo`](https://www.npmjs.com/package/@yldm-tech/ai-logo); the assets here are generated from the same sources and published at the same version.
+This package carries only the rendered assets — one directory, no code. For the React components see [`@yldm-ai/ai-logo`](https://www.npmjs.com/package/@yldm-ai/ai-logo); the assets here are generated from the same sources and published at the same version.
 
 ## Layout
 
@@ -18,13 +18,13 @@ Both hosts serve this package straight from npm, so pin `@latest` or an exact ve
 
 ```html
 <!-- unpkg -->
-<img height="64" src="https://unpkg.com/@yldm-tech/ai-logo-static-png@latest/light/openai.png" />
+<img height="64" src="https://unpkg.com/@yldm-ai/ai-logo-static-png@latest/light/openai.png" />
 
 <!-- npmmirror (aliyun) -->
-<img height="64" src="https://registry.npmmirror.com/@yldm-tech/ai-logo-static-png/latest/files/light/openai.png" />
+<img height="64" src="https://registry.npmmirror.com/@yldm-ai/ai-logo-static-png/latest/files/light/openai.png" />
 ```
 
-The same files are also readable from GitHub, which is what `getLobeIconCDN(id, { cdn: "github" })` in `@yldm-tech/ai-logo` returns.
+The same files are also readable from GitHub, which is what `getLobeIconCDN(id, { cdn: "github" })` in `@yldm-ai/ai-logo` returns.
 
 ## License
 

@@ -1,4 +1,4 @@
-import { version } from "@yldm-tech/ai-logo/package.json";
+import { version } from "@yldm-ai/ai-logo/package.json";
 import { motion } from "motion/react";
 import { useTranslation } from "react-i18next";
 

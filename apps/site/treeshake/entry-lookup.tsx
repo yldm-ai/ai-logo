@@ -1,4 +1,4 @@
-import { ProviderIcon } from "@yldm-tech/ai-logo";
+import { ProviderIcon } from "@yldm-ai/ai-logo";
 
 import { renderToStaticMarkup } from "react-dom/server";
 

@@ -1,4 +1,4 @@
-import * as AiLogo from "@yldm-tech/ai-logo";
+import * as AiLogo from "@yldm-ai/ai-logo";
 
 import type { CompoundIcon } from "../registry";
 

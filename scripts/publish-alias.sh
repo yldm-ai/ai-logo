@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 #
-# Publishes packages/alias under the unscoped name `ai-logo`, at the version that was just released as @yldm-tech/ai-logo.
+# Publishes packages/alias under the unscoped name `ai-logo`, at the version that was just released as @yldm-ai/ai-logo.
 #
-# The alias is a few hundred bytes: one `export * from "@yldm-tech/ai-logo"` and a dependency on that exact version. It exists so the unscoped name stays installable and keeps pointing at the real package, rather than being a second copy of the build that drifts from it.
+# The alias is a few hundred bytes: one `export * from "@yldm-ai/ai-logo"` and a dependency on that exact version. It exists so the unscoped name stays installable and keeps pointing at the real package, rather than being a second copy of the build that drifts from it.
 #
 # semantic-release only knows about the root package, so this runs after it, from the same working tree. The version comes from the root package.json after semantic-release has bumped it, which keeps the two names in lockstep.
 #
@@ -15,7 +15,7 @@
 set -euo pipefail
 
 ALIAS_NAME='ai-logo'
-PRIMARY_NAME='@yldm-tech/ai-logo'
+PRIMARY_NAME='@yldm-ai/ai-logo'
 ALIAS_DIR='packages/alias'
 
 VERSION=$(node -p "require('./package.json').version")
