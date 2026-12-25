@@ -2,6 +2,12 @@
 
 # Changelog
 
+## [1.24.0](https://github.com/yldm-ai/ai-logo/compare/v1.23.0...v1.24.0) (2026-12-25)
+
+### Features
+
+- move the packages and Go modules to the yldm-ai name ([d182726](https://github.com/yldm-ai/ai-logo/commit/d182726a8e69bdf259ea176eab10876dbd5ffb63))
+
 ## [1.23.0](https://github.com/yldm-ai/ai-logo/compare/v1.22.0...v1.23.0) (2026-12-25)
 
 ### Features
