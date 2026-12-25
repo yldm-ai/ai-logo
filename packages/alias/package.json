@@ -30,7 +30,7 @@
   "types": "index.d.mts",
   "publishConfig": {
     "access": "public",
-    "registry": "https://registry.npmjs.org"
+    "registry": "https://registry.npmjs.org/"
   },
   "dependencies": {
     "@yldm-tech/ai-logo": "workspace:*"
