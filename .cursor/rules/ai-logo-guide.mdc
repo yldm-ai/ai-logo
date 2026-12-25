@@ -10,7 +10,7 @@ How this repository is laid out and what adding an icon actually involves. [CONT
 
 ## Project Overview
 
-1321 brands — AI companies, models and applications plus mainstream non-AI services — each a React component under `src/`, published as `@yldm-tech/ai-logo`. The repository is a pnpm workspace and pnpm is required — `vite` is aliased to `@voidzero-dev/vite-plus-core` through a catalog in `pnpm-workspace.yaml`, which no other package manager reads.
+1321 brands — AI companies, models and applications plus mainstream non-AI services — each a React component under `src/`, published as `@yldm-ai/ai-logo`. The repository is a pnpm workspace and pnpm is required — `vite` is aliased to `@voidzero-dev/vite-plus-core` through a catalog in `pnpm-workspace.yaml`, which no other package manager reads.
 
 ## Directory Structure
 
@@ -218,7 +218,7 @@ Porting the icon to react-native is `pnpm run auto-converter-web-icons-to-rn`, w
 ## Usage
 
 ```tsx
-import { Claude, ProviderIcon } from "@yldm-tech/ai-logo";
+import { Claude, ProviderIcon } from "@yldm-ai/ai-logo";
 
 <Claude size={24} />
 <Claude.Color size={24} />

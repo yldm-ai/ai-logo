@@ -1,4 +1,4 @@
-import { ModelIcon, ProviderIcon } from "@yldm-tech/ai-logo";
+import { ModelIcon, ProviderIcon } from "@yldm-ai/ai-logo";
 import { Trans, useTranslation } from "react-i18next";
 
 import { Code } from "../components/Code";

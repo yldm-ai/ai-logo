@@ -1,4 +1,4 @@
-module github.com/yldm-tech/ai-logo/mygo
+module github.com/yldm-ai/ai-logo/mygo
 
 go 1.27.3
 

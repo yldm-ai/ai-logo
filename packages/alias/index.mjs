@@ -1,1 +1,1 @@
-export * from "@yldm-tech/ai-logo";
+export * from "@yldm-ai/ai-logo";

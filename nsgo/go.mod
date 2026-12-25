@@ -1,4 +1,4 @@
-module github.com/yldm-tech/ai-logo/nsgo
+module github.com/yldm-ai/ai-logo/nsgo
 
 go 1.26.0
 

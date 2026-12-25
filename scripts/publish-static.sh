@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 #
-# Publishes the four static asset packages at the version that was just released as @yldm-tech/ai-logo.
+# Publishes the four static asset packages at the version that was just released as @yldm-ai/ai-logo.
 #
 # These carry the rendered SVG, PNG, WebP and avatar files that getLobeIconCDN's `unpkg` and `aliyun`
 # hosts resolve. Both hosts serve npm, so those two branches of a public API only work if these are
@@ -29,7 +29,7 @@ published=0
 skipped=0
 
 for format in "${FORMATS[@]}"; do
-  name="@yldm-tech/ai-logo-static-${format}"
+  name="@yldm-ai/ai-logo-static-${format}"
   dir="packages/static-${format}"
 
   if npm view "${name}@${VERSION}" version >/dev/null 2>&1; then

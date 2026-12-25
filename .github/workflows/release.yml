@@ -103,7 +103,7 @@ jobs:
             *) echo "::error::Released ${version}, which is not on the v1 line. An upstream tag is probably being treated as this project's last release."; exit 1 ;;
           esac
 
-      # `mygo/` and `nsgo/` are nested Go modules, so the Go tool looks for tags prefixed by the module directory rather than the root npm tag. Keep those tags on the exact release commit so `go get github.com/yldm-tech/ai-logo/nsgo@vX.Y.Z` resolves the same assets as the npm packages.
+      # `mygo/` and `nsgo/` are nested Go modules, so the Go tool looks for tags prefixed by the module directory rather than the root npm tag. Keep those tags on the exact release commit so `go get github.com/yldm-ai/ai-logo/nsgo@vX.Y.Z` resolves the same assets as the npm packages.
       - name: Tag the Go modules
         if: steps.release.outputs.version_before != steps.release.outputs.version_after
         run: |
@@ -125,7 +125,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
 
-      # semantic-release publishes @yldm-tech/ai-logo only. The unscoped `ai-logo` alias that re-exports it and the four static asset packages the CDN helper resolves go out here, at the same version.
+      # semantic-release publishes @yldm-ai/ai-logo only. The unscoped `ai-logo` alias that re-exports it and the four static asset packages the CDN helper resolves go out here, at the same version.
       #
       # `!cancelled()` rather than success(): if the release step fails after npm publish has already run, package.json holds the new version and these scripts — each of which skips a name already published at that version — complete the set instead of leaving it half-released forever. When no release happened they publish whatever of the set is still missing at the current version, and are no-ops once all of it is there.
       #
@@ -145,21 +145,21 @@ jobs:
           version=$(node -p "require('./package.json').version")
           if [ "${RELEASE_OUTCOME}" = "success" ] && [ "${VERSION_BEFORE}" != "${VERSION_AFTER}" ]; then
             echo "published=true" >> "$GITHUB_OUTPUT"
-            echo "semantic-release published @yldm-tech/ai-logo@${version} in this run."
+            echo "semantic-release published @yldm-ai/ai-logo@${version} in this run."
             exit 0
           fi
           # 36 attempts 10 seconds apart outlast the registry's five-minute packument cache.
           for _ in $(seq 1 36); do
-            if output=$(npm view "@yldm-tech/ai-logo@${version}" version 2>&1); then
+            if output=$(npm view "@yldm-ai/ai-logo@${version}" version 2>&1); then
               echo "published=true" >> "$GITHUB_OUTPUT"
-              echo "@yldm-tech/ai-logo@${version} is on the registry."
+              echo "@yldm-ai/ai-logo@${version} is on the registry."
               exit 0
             fi
             sleep 10
           done
           echo "published=false" >> "$GITHUB_OUTPUT"
           echo "${output}"
-          echo "::error::@yldm-tech/ai-logo@${version} is not on the registry, so the alias and the static packages are skipped. They would otherwise be published at a version the package they point at does not have."
+          echo "::error::@yldm-ai/ai-logo@${version} is not on the registry, so the alias and the static packages are skipped. They would otherwise be published at a version the package they point at does not have."
           exit 1
 
       - name: Publish unscoped alias

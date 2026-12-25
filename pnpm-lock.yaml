@@ -309,7 +309,7 @@ importers:
 
   apps/site:
     dependencies:
-      '@yldm-tech/ai-logo':
+      '@yldm-ai/ai-logo':
         specifier: workspace:*
         version: link:../..
       i18next:
@@ -355,7 +355,7 @@ importers:
 
   packages/alias:
     dependencies:
-      '@yldm-tech/ai-logo':
+      '@yldm-ai/ai-logo':
         specifier: workspace:*
         version: link:../..
 

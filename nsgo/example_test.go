@@ -3,8 +3,8 @@ package ailogo_test
 import (
 	"github.com/nsgo-dev/nsgo/core"
 	"github.com/nsgo-dev/nsgo/ui"
-	ailogo "github.com/yldm-tech/ai-logo/nsgo"
-	"github.com/yldm-tech/ai-logo/nsgo/avatar"
+	ailogo "github.com/yldm-ai/ai-logo/nsgo"
+	"github.com/yldm-ai/ai-logo/nsgo/avatar"
 )
 
 // The README's sample, compiled so a change in NSGo's API breaks the build here rather than in a reader's app.

@@ -3,7 +3,7 @@
  *
  * It runs under vitest because that is how a React app consumes this — through a bundler, with jsdom standing in for the browser. It no longer has to: dropping the @lobehub/ui peer dependency, which pulled in a package with no exports map, made the built output resolvable in bare Node ESM as well.
  */
-import { ModelIcon, ProviderIcon, toc } from "@yldm-tech/ai-logo";
+import { ModelIcon, ProviderIcon, toc } from "@yldm-ai/ai-logo";
 import { renderToStaticMarkup } from "react-dom/server";
 import { describe, expect, it } from "vite-plus/test";
 

@@ -5,7 +5,7 @@ The Go module for using [AI Logo](https://ailogo.yldm.ai) marks in [MyGo](https:
 ## Install
 
 ```bash
-go get github.com/yldm-tech/ai-logo/mygo
+go get github.com/yldm-ai/ai-logo/mygo
 ```
 
 The module follows the AI Logo release line. Pin the version together with `github.com/egoist/mygo` when reproducible builds matter.
@@ -20,7 +20,7 @@ import (
 
 	"github.com/egoist/mygo"
 	"github.com/egoist/mygo/ui"
-	"github.com/yldm-tech/ai-logo/mygo"
+	"github.com/yldm-ai/ai-logo/mygo"
 )
 
 var openAI = ailogo.MustParse("openai", ailogo.Mono)
@@ -56,7 +56,7 @@ cdnURL, err := ailogo.URL("gemini", ailogo.Color)
 Available vector variants are `Mono`, `Color`, `Text`, `TextColor`, `TextCn`, `Brand` and `BrandColor`. The optional [`avatar`](./avatar) subpackage contains rendered WebP avatars and is kept separate so vector-only applications do not include the avatar archive.
 
 ```bash
-go get github.com/yldm-tech/ai-logo/mygo/avatar
+go get github.com/yldm-ai/ai-logo/mygo/avatar
 ```
 
 ```go
