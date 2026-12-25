@@ -16,6 +16,8 @@ permissions:
   id-token: write
   issues: write
   pull-requests: write
+  # Records the result of that Test CI run on the release commit.
+  statuses: write
 
 # Two pushes to main must not release concurrently: semantic-release decides the next version from the
 # tags it can see, and a loser that started before the winner tagged would compute the same number.
