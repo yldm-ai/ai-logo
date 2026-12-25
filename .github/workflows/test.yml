@@ -1,6 +1,8 @@
 name: Test CI
 on:
   pull_request:
+  # Release CI dispatches this on the release commit, which is pushed to main only once this has passed on it. See scripts/release/verified-git.cjs.
+  workflow_dispatch:
 
 # Read-only. Declared rather than left to the repository default, which the other two workflows already set and this one did not.
 permissions:

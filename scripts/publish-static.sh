@@ -16,7 +16,7 @@
 # partial failure completes the set rather than erroring.
 #
 # Usage:
-#   scripts/publish-static.sh              # CI: auth comes from NPM_TOKEN
+#   scripts/publish-static.sh              # CI: npm authenticates through trusted publishing (OIDC)
 #   scripts/publish-static.sh --otp=123456 # local: account has 2FA on writes
 
 set -euo pipefail

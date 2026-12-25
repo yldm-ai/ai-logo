@@ -59,7 +59,15 @@ const withInlineConvention = (plugin) => {
   return [name, { ...rest, parserOpts, preset: "conventionalcommits", presetConfig: { types } }];
 };
 
+// main requires the `test` check, so the release commit has to pass it before it can be pushed there. The wrapper does that and leaves the rest to @semantic-release/git.
+const withVerifiedGit = (plugin) => {
+  const [name, options] = Array.isArray(plugin) ? plugin : [plugin, {}];
+  return name === "@semantic-release/git"
+    ? ["./scripts/release/verified-git.cjs", options]
+    : plugin;
+};
+
 module.exports = {
   ...base,
-  plugins: base.plugins.map(withInlineConvention),
+  plugins: base.plugins.map(withInlineConvention).map(withVerifiedGit),
 };
