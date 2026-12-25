@@ -2,6 +2,17 @@
 
 # Changelog
 
+## [1.23.0](https://github.com/yldm-ai/ai-logo/compare/v1.22.0...v1.23.0) (2026-12-25)
+
+### Features
+
+- add the NSGo Bot icon ([2d3941b](https://github.com/yldm-ai/ai-logo/commit/2d3941bb786e1bf642469ebfa6f763c4443bb777))
+
+### Styles
+
+- render the new Ideogram symbol in the static rasters ([19e7fb6](https://github.com/yldm-ai/ai-logo/commit/19e7fb61d0fe1ef8bd4954a118673c01f7f9328d))
+- update the Ideogram icon to its new symbol ([0b81196](https://github.com/yldm-ai/ai-logo/commit/0b8119612dc6dffe462b7bb564dedffb52f3d46f))
+
 ## [1.22.0](https://github.com/yldm-tech/ai-logo/compare/v1.21.0...v1.22.0) (2026-11-14)
 
 ### Features
