@@ -8,7 +8,7 @@ The Go module for using [AI Logo](https://ailogo.yldm.ai) marks in [NSGo](https:
 go get github.com/yldm-ai/ai-logo/nsgo
 ```
 
-The module follows the AI Logo release line. NSGo has no tagged releases yet, so this module pins an `nsgo` pseudo-version; your app's `go.mod` resolves to whichever is newer, yours or this one.
+The module follows the AI Logo release line. It requires NSGo v0.8.0, which needs Go 1.27.5 or later; your app's `go.mod` resolves to whichever NSGo is newer, yours or this one.
 
 ## Use an icon
 

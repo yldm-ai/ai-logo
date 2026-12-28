@@ -137,7 +137,7 @@ func find(archive *zip.Reader, name string) *zip.File {
 	return nil
 }
 
-// Parse reads and parses an SVG for core.Icon, core.SVGView or ui.Icon. Parsed SVGs are cached for the lifetime of the process and shared between callers, so calling it from a component's render is cheap after the first time.
+// Parse reads and parses an SVG for core.Icon or core.SVGView. Parsed SVGs are cached for the lifetime of the process and shared between callers, so calling it from a component's render is cheap after the first time.
 func Parse(id string, variant Variant) (*core.SVG, error) {
 	name, err := Filename(id, variant)
 	if err != nil {
