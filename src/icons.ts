@@ -65,13 +65,21 @@ export { default as Anthropic, type CompoundedIcon as AnthropicProps } from "./A
 export { default as Antigravity, type CompoundedIcon as AntigravityProps } from "./Antigravity";
 export { default as Anyscale, type CompoundedIcon as AnyscaleProps } from "./Anyscale";
 export { default as Anytype, type CompoundedIcon as AnytypeProps } from "./Anytype";
+export { default as Apache, type CompoundedIcon as ApacheProps } from "./Apache";
 export {
   default as ApacheAirflow,
   type CompoundedIcon as ApacheAirflowProps,
 } from "./ApacheAirflow";
+export { default as ApacheAnt, type CompoundedIcon as ApacheAntProps } from "./ApacheAnt";
+export {
+  default as ApacheCouchDB,
+  type CompoundedIcon as ApacheCouchDBProps,
+} from "./ApacheCouchDB";
 export { default as ApacheFlink, type CompoundedIcon as ApacheFlinkProps } from "./ApacheFlink";
+export { default as ApacheGroovy, type CompoundedIcon as ApacheGroovyProps } from "./ApacheGroovy";
 export { default as ApacheHadoop, type CompoundedIcon as ApacheHadoopProps } from "./ApacheHadoop";
 export { default as ApacheKafka, type CompoundedIcon as ApacheKafkaProps } from "./ApacheKafka";
+export { default as ApacheSolr, type CompoundedIcon as ApacheSolrProps } from "./ApacheSolr";
 export { default as ApacheSpark, type CompoundedIcon as ApacheSparkProps } from "./ApacheSpark";
 export {
   default as ApacheSuperset,
@@ -199,6 +207,7 @@ export { default as Carrefour, type CompoundedIcon as CarrefourProps } from "./C
 export { default as CashApp, type CompoundedIcon as CashAppProps } from "./CashApp";
 export { default as Cassandra, type CompoundedIcon as CassandraProps } from "./Cassandra";
 export { default as CDProjekt, type CompoundedIcon as CDProjektProps } from "./CDProjekt";
+export { default as Celery, type CompoundedIcon as CeleryProps } from "./Celery";
 export { default as CelestoAI, type CompoundedIcon as CelestoAIProps } from "./CelestoAI";
 export { default as CentML, type CompoundedIcon as CentMLProps } from "./CentML";
 export { default as CentOS, type CompoundedIcon as CentOSProps } from "./CentOS";
@@ -296,6 +305,7 @@ export { default as CPlusPlus, type CompoundedIcon as CPlusPlusProps } from "./C
 export { default as CrewAI, type CompoundedIcon as CrewAIProps } from "./CrewAI";
 export { default as Crunchyroll, type CompoundedIcon as CrunchyrollProps } from "./Crunchyroll";
 export { default as Crusoe, type CompoundedIcon as CrusoeProps } from "./Crusoe";
+export { default as Crystal, type CompoundedIcon as CrystalProps } from "./Crystal";
 export { default as CSDN, type CompoundedIcon as CSDNProps } from "./CSDN";
 export { default as CSS, type CompoundedIcon as CSSProps } from "./CSS";
 export { default as Curl, type CompoundedIcon as CurlProps } from "./Curl";
@@ -433,6 +443,7 @@ export { default as Flickr, type CompoundedIcon as FlickrProps } from "./Flickr"
 export { default as FlightAware, type CompoundedIcon as FlightAwareProps } from "./FlightAware";
 export { default as Flora, type CompoundedIcon as FloraProps } from "./Flora";
 export { default as Flowith, type CompoundedIcon as FlowithProps } from "./Flowith";
+export { default as Fluentd, type CompoundedIcon as FluentdProps } from "./Fluentd";
 export { default as Flutter, type CompoundedIcon as FlutterProps } from "./Flutter";
 export { default as Flux, type CompoundedIcon as FluxProps } from "./Flux";
 export { default as FlyIo, type CompoundedIcon as FlyIoProps } from "./FlyIo";
@@ -440,6 +451,7 @@ export { default as Foodpanda, type CompoundedIcon as FoodpandaProps } from "./F
 export { default as Ford, type CompoundedIcon as FordProps } from "./Ford";
 export { default as Fortinet, type CompoundedIcon as FortinetProps } from "./Fortinet";
 export { default as Fortnite, type CompoundedIcon as FortniteProps } from "./Fortnite";
+export { default as Fortran, type CompoundedIcon as FortranProps } from "./Fortran";
 export { default as Framer, type CompoundedIcon as FramerProps } from "./Framer";
 export { default as FreeBSD, type CompoundedIcon as FreeBSDProps } from "./FreeBSD";
 export { default as Freepik, type CompoundedIcon as FreepikProps } from "./Freepik";
@@ -457,6 +469,7 @@ export { default as GeminiCLI, type CompoundedIcon as GeminiCLIProps } from "./G
 export { default as Gemma, type CompoundedIcon as GemmaProps } from "./Gemma";
 export { default as Genius, type CompoundedIcon as GeniusProps } from "./Genius";
 export { default as Ghost, type CompoundedIcon as GhostProps } from "./Ghost";
+export { default as Ghostty, type CompoundedIcon as GhosttyProps } from "./Ghostty";
 export { default as Giphy, type CompoundedIcon as GiphyProps } from "./Giphy";
 export { default as Git, type CompoundedIcon as GitProps } from "./Git";
 export { default as GitBook, type CompoundedIcon as GitBookProps } from "./GitBook";
@@ -580,6 +593,7 @@ export { default as Grok, type CompoundedIcon as GrokProps } from "./Grok";
 export { default as Groq, type CompoundedIcon as GroqProps } from "./Groq";
 export { default as Gulp, type CompoundedIcon as GulpProps } from "./Gulp";
 export { default as Gumroad, type CompoundedIcon as GumroadProps } from "./Gumroad";
+export { default as Gunicorn, type CompoundedIcon as GunicornProps } from "./Gunicorn";
 export { default as HackerOne, type CompoundedIcon as HackerOneProps } from "./HackerOne";
 export { default as HackerRank, type CompoundedIcon as HackerRankProps } from "./HackerRank";
 export { default as HackTheBox, type CompoundedIcon as HackTheBoxProps } from "./HackTheBox";
@@ -614,6 +628,7 @@ export { default as HP, type CompoundedIcon as HPProps } from "./HP";
 export { default as HSBC, type CompoundedIcon as HSBCProps } from "./HSBC";
 export { default as HTML5, type CompoundedIcon as HTML5Props } from "./HTML5";
 export { default as Htmx, type CompoundedIcon as HtmxProps } from "./Htmx";
+export { default as Htop, type CompoundedIcon as HtopProps } from "./Htop";
 export { default as Huawei, type CompoundedIcon as HuaweiProps } from "./Huawei";
 export { default as HuaweiCloud, type CompoundedIcon as HuaweiCloudProps } from "./HuaweiCloud";
 export { default as HubSpot, type CompoundedIcon as HubSpotProps } from "./HubSpot";
@@ -775,6 +790,7 @@ export { default as LmStudio, type CompoundedIcon as LmStudioProps } from "./LmS
 export { default as LobeHub, type CompoundedIcon as LobeHubProps } from "./LobeHub";
 export { default as Lodash, type CompoundedIcon as LodashProps } from "./Lodash";
 export { default as Logseq, type CompoundedIcon as LogseqProps } from "./Logseq";
+export { default as Logstash, type CompoundedIcon as LogstashProps } from "./Logstash";
 export { default as LongCat, type CompoundedIcon as LongCatProps } from "./LongCat";
 export { default as Looker, type CompoundedIcon as LookerProps } from "./Looker";
 export { default as Loom, type CompoundedIcon as LoomProps } from "./Loom";
@@ -788,6 +804,7 @@ export { default as Lumilo, type CompoundedIcon as LumiloProps } from "./Lumilo"
 export { default as Luogu, type CompoundedIcon as LuoguProps } from "./Luogu";
 export { default as Lyft, type CompoundedIcon as LyftProps } from "./Lyft";
 export { default as MacOS, type CompoundedIcon as MacOSProps } from "./MacOS";
+export { default as MacPorts, type CompoundedIcon as MacPortsProps } from "./MacPorts";
 export { default as Magic, type CompoundedIcon as MagicProps } from "./Magic";
 export { default as Mailchimp, type CompoundedIcon as MailchimpProps } from "./Mailchimp";
 export { default as Mailgun, type CompoundedIcon as MailgunProps } from "./Mailgun";
@@ -831,6 +848,7 @@ export { default as MetaAI, type CompoundedIcon as MetaAIProps } from "./MetaAI"
 export { default as Metabase, type CompoundedIcon as MetabaseProps } from "./Metabase";
 export { default as MetaGPT, type CompoundedIcon as MetaGPTProps } from "./MetaGPT";
 export { default as Metasploit, type CompoundedIcon as MetasploitProps } from "./Metasploit";
+export { default as Metro, type CompoundedIcon as MetroProps } from "./Metro";
 export { default as Microsoft, type CompoundedIcon as MicrosoftProps } from "./Microsoft";
 export { default as Midjourney, type CompoundedIcon as MidjourneyProps } from "./Midjourney";
 export { default as MiHoYo, type CompoundedIcon as MiHoYoProps } from "./MiHoYo";
@@ -853,6 +871,7 @@ export { default as Monzo, type CompoundedIcon as MonzoProps } from "./Monzo";
 export { default as Moodle, type CompoundedIcon as MoodleProps } from "./Moodle";
 export { default as Moonshot, type CompoundedIcon as MoonshotProps } from "./Moonshot";
 export { default as Morph, type CompoundedIcon as MorphProps } from "./Morph";
+export { default as Mosquitto, type CompoundedIcon as MosquittoProps } from "./Mosquitto";
 export { default as Motorola, type CompoundedIcon as MotorolaProps } from "./Motorola";
 export { default as Moxt, type CompoundedIcon as MoxtProps } from "./Moxt";
 export { default as Mozilla, type CompoundedIcon as MozillaProps } from "./Mozilla";
@@ -873,6 +892,7 @@ export { default as N8n, type CompoundedIcon as N8nProps } from "./N8n";
 export { default as Namecheap, type CompoundedIcon as NamecheapProps } from "./Namecheap";
 export { default as NanoBanana, type CompoundedIcon as NanoBananaProps } from "./NanoBanana";
 export { default as NASA, type CompoundedIcon as NASAProps } from "./NASA";
+export { default as NATS, type CompoundedIcon as NATSProps } from "./NATS";
 export { default as Naver, type CompoundedIcon as NaverProps } from "./Naver";
 export { default as NBA, type CompoundedIcon as NBAProps } from "./NBA";
 export { default as Nebius, type CompoundedIcon as NebiusProps } from "./Nebius";
@@ -903,6 +923,7 @@ export { default as Nim, type CompoundedIcon as NimProps } from "./Nim";
 export { default as Nissan, type CompoundedIcon as NissanProps } from "./Nissan";
 export { default as NixOS, type CompoundedIcon as NixOSProps } from "./NixOS";
 export { default as NodeJS, type CompoundedIcon as NodeJSProps } from "./NodeJS";
+export { default as Nodemon, type CompoundedIcon as NodemonProps } from "./Nodemon";
 export { default as Nokia, type CompoundedIcon as NokiaProps } from "./Nokia";
 export { default as Nomad, type CompoundedIcon as NomadProps } from "./Nomad";
 export { default as NordVPN, type CompoundedIcon as NordVPNProps } from "./NordVPN";
@@ -921,6 +942,7 @@ export { default as Npm, type CompoundedIcon as NpmProps } from "./Npm";
 export { default as NSGoBot, type CompoundedIcon as NSGoBotProps } from "./NSGoBot";
 export { default as NuGet, type CompoundedIcon as NuGetProps } from "./NuGet";
 export { default as NumPy, type CompoundedIcon as NumPyProps } from "./NumPy";
+export { default as Nushell, type CompoundedIcon as NushellProps } from "./Nushell";
 export { default as Nuxt, type CompoundedIcon as NuxtProps } from "./Nuxt";
 export { default as Nvidia, type CompoundedIcon as NvidiaProps } from "./Nvidia";
 export { default as Nx, type CompoundedIcon as NxProps } from "./Nx";
@@ -969,6 +991,7 @@ export { default as ORCID, type CompoundedIcon as ORCIDProps } from "./ORCID";
 export { default as Overleaf, type CompoundedIcon as OverleafProps } from "./Overleaf";
 export { default as OVH, type CompoundedIcon as OVHProps } from "./OVH";
 export { default as OWASP, type CompoundedIcon as OWASPProps } from "./OWASP";
+export { default as Oxc, type CompoundedIcon as OxcProps } from "./Oxc";
 export { default as Packer, type CompoundedIcon as PackerProps } from "./Packer";
 export { default as Paddle, type CompoundedIcon as PaddleProps } from "./Paddle";
 export { default as PagerDuty, type CompoundedIcon as PagerDutyProps } from "./PagerDuty";
@@ -992,6 +1015,7 @@ export { default as Payoneer, type CompoundedIcon as PayoneerProps } from "./Pay
 export { default as PayPal, type CompoundedIcon as PayPalProps } from "./PayPal";
 export { default as Paytm, type CompoundedIcon as PaytmProps } from "./Paytm";
 export { default as Penpot, type CompoundedIcon as PenpotProps } from "./Penpot";
+export { default as Perforce, type CompoundedIcon as PerforceProps } from "./Perforce";
 export { default as Perl, type CompoundedIcon as PerlProps } from "./Perl";
 export { default as Perplexity, type CompoundedIcon as PerplexityProps } from "./Perplexity";
 export { default as Peugeot, type CompoundedIcon as PeugeotProps } from "./Peugeot";
@@ -1014,6 +1038,7 @@ export { default as PlayStation, type CompoundedIcon as PlayStationProps } from 
 export { default as Plex, type CompoundedIcon as PlexProps } from "./Plex";
 export { default as Plotly, type CompoundedIcon as PlotlyProps } from "./Plotly";
 export { default as Pluralsight, type CompoundedIcon as PluralsightProps } from "./Pluralsight";
+export { default as PM2, type CompoundedIcon as PM2Props } from "./PM2";
 export { default as Pnpm, type CompoundedIcon as PnpmProps } from "./Pnpm";
 export { default as PocketBase, type CompoundedIcon as PocketBaseProps } from "./PocketBase";
 export { default as PocketCasts, type CompoundedIcon as PocketCastsProps } from "./PocketCasts";
@@ -1087,6 +1112,7 @@ export { default as RaspberryPi, type CompoundedIcon as RaspberryPiProps } from 
 export { default as Raycast, type CompoundedIcon as RaycastProps } from "./Raycast";
 export { default as Razer, type CompoundedIcon as RazerProps } from "./Razer";
 export { default as Razorpay, type CompoundedIcon as RazorpayProps } from "./Razorpay";
+export { default as Rclone, type CompoundedIcon as RcloneProps } from "./Rclone";
 export { default as React, type CompoundedIcon as ReactProps } from "./React";
 export {
   default as ReactHookForm,
@@ -1218,6 +1244,7 @@ export {
   type CompoundedIcon as StackOverflowProps,
 } from "./StackOverflow";
 export { default as Starbucks, type CompoundedIcon as StarbucksProps } from "./Starbucks";
+export { default as Starship, type CompoundedIcon as StarshipProps } from "./Starship";
 export { default as StateCloud, type CompoundedIcon as StateCloudProps } from "./StateCloud";
 export { default as Steam, type CompoundedIcon as SteamProps } from "./Steam";
 export { default as SteamDeck, type CompoundedIcon as SteamDeckProps } from "./SteamDeck";
@@ -1243,6 +1270,7 @@ export { default as Subaru, type CompoundedIcon as SubaruProps } from "./Subaru"
 export { default as SublimeText, type CompoundedIcon as SublimeTextProps } from "./SublimeText";
 export { default as SubModel, type CompoundedIcon as SubModelProps } from "./SubModel";
 export { default as Substack, type CompoundedIcon as SubstackProps } from "./Substack";
+export { default as Subversion, type CompoundedIcon as SubversionProps } from "./Subversion";
 export { default as Suno, type CompoundedIcon as SunoProps } from "./Suno";
 export { default as Supabase, type CompoundedIcon as SupabaseProps } from "./Supabase";
 export { default as Supercell, type CompoundedIcon as SupercellProps } from "./Supercell";
@@ -1309,6 +1337,7 @@ export { default as TPLink, type CompoundedIcon as TPLinkProps } from "./TPLink"
 export { default as Trae, type CompoundedIcon as TraeProps } from "./Trae";
 export { default as Traefik, type CompoundedIcon as TraefikProps } from "./Traefik";
 export { default as Trakt, type CompoundedIcon as TraktProps } from "./Trakt";
+export { default as Transmission, type CompoundedIcon as TransmissionProps } from "./Transmission";
 export { default as TravisCI, type CompoundedIcon as TravisCIProps } from "./TravisCI";
 export { default as Trello, type CompoundedIcon as TrelloProps } from "./Trello";
 export { default as Tripadvisor, type CompoundedIcon as TripadvisorProps } from "./Tripadvisor";
