@@ -1104,6 +1104,25 @@
     "title": "Anytype"
   },
   {
+    "color": "#D22128",
+    "desc": "https://www.apache.org",
+    "docsUrl": "apache",
+    "fullTitle": "Apache",
+    "group": "service",
+    "id": "Apache",
+    "param": {
+      "hasAvatar": true,
+      "hasBrand": false,
+      "hasBrandColor": false,
+      "hasColor": true,
+      "hasCombine": false,
+      "hasText": false,
+      "hasTextCn": false,
+      "hasTextColor": false
+    },
+    "title": "Apache"
+  },
+  {
     "color": "#017CEE",
     "desc": "https://airflow.apache.org",
     "docsUrl": "apache-airflow",
@@ -1123,6 +1142,44 @@
     "title": "Apache Airflow"
   },
   {
+    "color": "#A81C7D",
+    "desc": "https://ant.apache.org",
+    "docsUrl": "apache-ant",
+    "fullTitle": "Apache Ant",
+    "group": "service",
+    "id": "ApacheAnt",
+    "param": {
+      "hasAvatar": true,
+      "hasBrand": false,
+      "hasBrandColor": false,
+      "hasColor": true,
+      "hasCombine": false,
+      "hasText": false,
+      "hasTextCn": false,
+      "hasTextColor": false
+    },
+    "title": "Apache Ant"
+  },
+  {
+    "color": "#E42528",
+    "desc": "https://couchdb.apache.org",
+    "docsUrl": "apache-couch-db",
+    "fullTitle": "Apache CouchDB",
+    "group": "service",
+    "id": "ApacheCouchDB",
+    "param": {
+      "hasAvatar": true,
+      "hasBrand": false,
+      "hasBrandColor": false,
+      "hasColor": true,
+      "hasCombine": false,
+      "hasText": false,
+      "hasTextCn": false,
+      "hasTextColor": false
+    },
+    "title": "Apache CouchDB"
+  },
+  {
     "color": "#E6526F",
     "desc": "https://flink.apache.org",
     "docsUrl": "apache-flink",
@@ -1140,6 +1197,25 @@
       "hasTextColor": false
     },
     "title": "Apache Flink"
+  },
+  {
+    "color": "#4298B8",
+    "desc": "https://groovy-lang.org",
+    "docsUrl": "apache-groovy",
+    "fullTitle": "Apache Groovy",
+    "group": "service",
+    "id": "ApacheGroovy",
+    "param": {
+      "hasAvatar": true,
+      "hasBrand": false,
+      "hasBrandColor": false,
+      "hasColor": true,
+      "hasCombine": false,
+      "hasText": false,
+      "hasTextCn": false,
+      "hasTextColor": false
+    },
+    "title": "Apache Groovy"
   },
   {
     "color": "#66CCFF",
@@ -1178,6 +1254,25 @@
       "hasTextColor": false
     },
     "title": "Apache Kafka"
+  },
+  {
+    "color": "#D9411E",
+    "desc": "https://solr.apache.org",
+    "docsUrl": "apache-solr",
+    "fullTitle": "Apache Solr",
+    "group": "service",
+    "id": "ApacheSolr",
+    "param": {
+      "hasAvatar": true,
+      "hasBrand": false,
+      "hasBrandColor": false,
+      "hasColor": true,
+      "hasCombine": false,
+      "hasText": false,
+      "hasTextCn": false,
+      "hasTextColor": false
+    },
+    "title": "Apache Solr"
   },
   {
     "color": "#E25A1C",
@@ -3254,6 +3349,25 @@
     "title": "CD Projekt"
   },
   {
+    "color": "#37814A",
+    "desc": "https://docs.celeryq.dev",
+    "docsUrl": "celery",
+    "fullTitle": "Celery",
+    "group": "service",
+    "id": "Celery",
+    "param": {
+      "hasAvatar": true,
+      "hasBrand": false,
+      "hasBrandColor": false,
+      "hasColor": true,
+      "hasCombine": false,
+      "hasText": false,
+      "hasTextCn": false,
+      "hasTextColor": false
+    },
+    "title": "Celery"
+  },
+  {
     "color": "#000",
     "desc": "https://celesto.ai",
     "docsUrl": "celesto-ai",
@@ -4757,6 +4871,25 @@
       "hasTextColor": false
     },
     "title": "Crusoe"
+  },
+  {
+    "color": "#000000",
+    "desc": "https://crystal-lang.org",
+    "docsUrl": "crystal",
+    "fullTitle": "Crystal",
+    "group": "service",
+    "id": "Crystal",
+    "param": {
+      "hasAvatar": true,
+      "hasBrand": false,
+      "hasBrandColor": false,
+      "hasColor": false,
+      "hasCombine": false,
+      "hasText": false,
+      "hasTextCn": false,
+      "hasTextColor": false
+    },
+    "title": "Crystal"
   },
   {
     "color": "#FC5531",
@@ -7250,6 +7383,25 @@
     "title": "Flowith"
   },
   {
+    "color": "#0E83C8",
+    "desc": "https://www.fluentd.org",
+    "docsUrl": "fluentd",
+    "fullTitle": "Fluentd",
+    "group": "service",
+    "id": "Fluentd",
+    "param": {
+      "hasAvatar": true,
+      "hasBrand": false,
+      "hasBrandColor": false,
+      "hasColor": true,
+      "hasCombine": false,
+      "hasText": false,
+      "hasTextCn": false,
+      "hasTextColor": false
+    },
+    "title": "Fluentd"
+  },
+  {
     "color": "#02569B",
     "desc": "https://flutter.dev",
     "docsUrl": "flutter",
@@ -7381,6 +7533,25 @@
       "hasTextColor": false
     },
     "title": "Fortnite"
+  },
+  {
+    "color": "#734F96",
+    "desc": "https://fortran-lang.org",
+    "docsUrl": "fortran",
+    "fullTitle": "Fortran",
+    "group": "service",
+    "id": "Fortran",
+    "param": {
+      "hasAvatar": true,
+      "hasBrand": false,
+      "hasBrandColor": false,
+      "hasColor": true,
+      "hasCombine": false,
+      "hasText": false,
+      "hasTextCn": false,
+      "hasTextColor": false
+    },
+    "title": "Fortran"
   },
   {
     "color": "#0055FF",
@@ -7648,6 +7819,25 @@
       "hasTextColor": false
     },
     "title": "Ghost"
+  },
+  {
+    "color": "#3551F3",
+    "desc": "https://ghostty.org",
+    "docsUrl": "ghostty",
+    "fullTitle": "Ghostty",
+    "group": "service",
+    "id": "Ghostty",
+    "param": {
+      "hasAvatar": true,
+      "hasBrand": false,
+      "hasBrandColor": false,
+      "hasColor": true,
+      "hasCombine": false,
+      "hasText": false,
+      "hasTextCn": false,
+      "hasTextColor": false
+    },
+    "title": "Ghostty"
   },
   {
     "color": "#FF6666",
@@ -9189,6 +9379,25 @@
     "title": "Gumroad"
   },
   {
+    "color": "#499848",
+    "desc": "https://gunicorn.org",
+    "docsUrl": "gunicorn",
+    "fullTitle": "Gunicorn",
+    "group": "service",
+    "id": "Gunicorn",
+    "param": {
+      "hasAvatar": true,
+      "hasBrand": false,
+      "hasBrandColor": false,
+      "hasColor": true,
+      "hasCombine": false,
+      "hasText": false,
+      "hasTextCn": false,
+      "hasTextColor": false
+    },
+    "title": "Gunicorn"
+  },
+  {
     "color": "#494649",
     "desc": "https://www.hackerone.com",
     "docsUrl": "hacker-one",
@@ -9778,6 +9987,25 @@
       "hasTextColor": false
     },
     "title": "htmx"
+  },
+  {
+    "color": "#009020",
+    "desc": "https://htop.dev",
+    "docsUrl": "htop",
+    "fullTitle": "htop",
+    "group": "service",
+    "id": "Htop",
+    "param": {
+      "hasAvatar": true,
+      "hasBrand": false,
+      "hasBrandColor": false,
+      "hasColor": true,
+      "hasCombine": false,
+      "hasText": false,
+      "hasTextCn": false,
+      "hasTextColor": false
+    },
+    "title": "htop"
   },
   {
     "color": "#C7000B",
@@ -12672,6 +12900,25 @@
     "title": "Logseq"
   },
   {
+    "color": "#005571",
+    "desc": "https://www.elastic.co/logstash",
+    "docsUrl": "logstash",
+    "fullTitle": "Logstash",
+    "group": "service",
+    "id": "Logstash",
+    "param": {
+      "hasAvatar": true,
+      "hasBrand": false,
+      "hasBrandColor": false,
+      "hasColor": true,
+      "hasCombine": false,
+      "hasText": false,
+      "hasTextCn": false,
+      "hasTextColor": false
+    },
+    "title": "Logstash"
+  },
+  {
     "color": "#fff",
     "desc": "https://longcat.chat/",
     "docsUrl": "long-cat",
@@ -12917,6 +13164,25 @@
       "hasTextColor": false
     },
     "title": "macOS"
+  },
+  {
+    "color": "#1E79E9",
+    "desc": "https://www.macports.org",
+    "docsUrl": "mac-ports",
+    "fullTitle": "MacPorts",
+    "group": "service",
+    "id": "MacPorts",
+    "param": {
+      "hasAvatar": true,
+      "hasBrand": false,
+      "hasBrandColor": false,
+      "hasColor": true,
+      "hasCombine": false,
+      "hasText": false,
+      "hasTextCn": false,
+      "hasTextColor": false
+    },
+    "title": "MacPorts"
   },
   {
     "color": "#fff",
@@ -13737,6 +14003,25 @@
     "title": "Metasploit"
   },
   {
+    "color": "#EF4242",
+    "desc": "https://metrobundler.dev",
+    "docsUrl": "metro",
+    "fullTitle": "Metro",
+    "group": "service",
+    "id": "Metro",
+    "param": {
+      "hasAvatar": true,
+      "hasBrand": false,
+      "hasBrandColor": false,
+      "hasColor": true,
+      "hasCombine": false,
+      "hasText": false,
+      "hasTextCn": false,
+      "hasTextColor": false
+    },
+    "title": "Metro"
+  },
+  {
     "color": "#00A4EF",
     "desc": "https://microsoft.com",
     "docsUrl": "microsoft",
@@ -14157,6 +14442,25 @@
     "title": "Morph"
   },
   {
+    "color": "#3C5280",
+    "desc": "https://mosquitto.org",
+    "docsUrl": "mosquitto",
+    "fullTitle": "Eclipse Mosquitto",
+    "group": "service",
+    "id": "Mosquitto",
+    "param": {
+      "hasAvatar": true,
+      "hasBrand": false,
+      "hasBrandColor": false,
+      "hasColor": true,
+      "hasCombine": false,
+      "hasText": false,
+      "hasTextCn": false,
+      "hasTextColor": false
+    },
+    "title": "Eclipse Mosquitto"
+  },
+  {
     "color": "#E1140A",
     "desc": "https://www.motorola.com",
     "docsUrl": "motorola",
@@ -14478,6 +14782,25 @@
       "hasTextColor": false
     },
     "title": "NASA"
+  },
+  {
+    "color": "#27AAE1",
+    "desc": "https://nats.io",
+    "docsUrl": "nats",
+    "fullTitle": "NATS",
+    "group": "service",
+    "id": "NATS",
+    "param": {
+      "hasAvatar": true,
+      "hasBrand": false,
+      "hasBrandColor": false,
+      "hasColor": true,
+      "hasCombine": false,
+      "hasText": false,
+      "hasTextCn": false,
+      "hasTextColor": false
+    },
+    "title": "NATS"
   },
   {
     "color": "#03C75A",
@@ -14993,6 +15316,25 @@
     "title": "Node.js"
   },
   {
+    "color": "#76D04B",
+    "desc": "https://nodemon.io",
+    "docsUrl": "nodemon",
+    "fullTitle": "Nodemon",
+    "group": "service",
+    "id": "Nodemon",
+    "param": {
+      "hasAvatar": true,
+      "hasBrand": false,
+      "hasBrandColor": false,
+      "hasColor": true,
+      "hasCombine": false,
+      "hasText": false,
+      "hasTextCn": false,
+      "hasTextColor": false
+    },
+    "title": "Nodemon"
+  },
+  {
     "color": "#005AFF",
     "desc": "https://www.nokia.com",
     "docsUrl": "nokia",
@@ -15277,6 +15619,25 @@
       "hasTextColor": false
     },
     "title": "NumPy"
+  },
+  {
+    "color": "#4E9A06",
+    "desc": "https://www.nushell.sh",
+    "docsUrl": "nushell",
+    "fullTitle": "Nushell",
+    "group": "service",
+    "id": "Nushell",
+    "param": {
+      "hasAvatar": true,
+      "hasBrand": false,
+      "hasBrandColor": false,
+      "hasColor": true,
+      "hasCombine": false,
+      "hasText": false,
+      "hasTextCn": false,
+      "hasTextColor": false
+    },
+    "title": "Nushell"
   },
   {
     "color": "#00DC82",
@@ -16020,6 +16381,25 @@
     "title": "OWASP"
   },
   {
+    "color": "#00F7F1",
+    "desc": "https://oxc.rs",
+    "docsUrl": "oxc",
+    "fullTitle": "Oxc",
+    "group": "service",
+    "id": "Oxc",
+    "param": {
+      "hasAvatar": true,
+      "hasBrand": false,
+      "hasBrandColor": false,
+      "hasColor": true,
+      "hasCombine": false,
+      "hasText": false,
+      "hasTextCn": false,
+      "hasTextColor": false
+    },
+    "title": "Oxc"
+  },
+  {
     "color": "#02A8EF",
     "desc": "https://www.packer.io",
     "docsUrl": "packer",
@@ -16341,6 +16721,25 @@
       "hasTextColor": false
     },
     "title": "Penpot"
+  },
+  {
+    "color": "#4C00FF",
+    "desc": "https://www.perforce.com",
+    "docsUrl": "perforce",
+    "fullTitle": "Perforce",
+    "group": "service",
+    "id": "Perforce",
+    "param": {
+      "hasAvatar": true,
+      "hasBrand": false,
+      "hasBrandColor": false,
+      "hasColor": true,
+      "hasCombine": false,
+      "hasText": false,
+      "hasTextCn": false,
+      "hasTextColor": false
+    },
+    "title": "Perforce"
   },
   {
     "color": "#0073A1",
@@ -16759,6 +17158,25 @@
       "hasTextColor": false
     },
     "title": "Pluralsight"
+  },
+  {
+    "color": "#2B037A",
+    "desc": "https://pm2.keymetrics.io",
+    "docsUrl": "p-m-2",
+    "fullTitle": "PM2",
+    "group": "service",
+    "id": "PM2",
+    "param": {
+      "hasAvatar": true,
+      "hasBrand": false,
+      "hasBrandColor": false,
+      "hasColor": false,
+      "hasCombine": false,
+      "hasText": false,
+      "hasTextCn": false,
+      "hasTextColor": false
+    },
+    "title": "PM2"
   },
   {
     "color": "#F69220",
@@ -18091,6 +18509,25 @@
       "hasTextColor": false
     },
     "title": "Razorpay"
+  },
+  {
+    "color": "#3F79AD",
+    "desc": "https://rclone.org",
+    "docsUrl": "rclone",
+    "fullTitle": "Rclone",
+    "group": "service",
+    "id": "Rclone",
+    "param": {
+      "hasAvatar": true,
+      "hasBrand": false,
+      "hasBrandColor": false,
+      "hasColor": true,
+      "hasCombine": false,
+      "hasText": false,
+      "hasTextCn": false,
+      "hasTextColor": false
+    },
+    "title": "Rclone"
   },
   {
     "color": "#61DAFB",
@@ -20243,6 +20680,25 @@
     "title": "Starbucks"
   },
   {
+    "color": "#DD0B78",
+    "desc": "https://starship.rs",
+    "docsUrl": "starship",
+    "fullTitle": "Starship",
+    "group": "service",
+    "id": "Starship",
+    "param": {
+      "hasAvatar": true,
+      "hasBrand": false,
+      "hasBrandColor": false,
+      "hasColor": true,
+      "hasCombine": false,
+      "hasText": false,
+      "hasTextCn": false,
+      "hasTextColor": false
+    },
+    "title": "Starship"
+  },
+  {
     "color": "#DF0428",
     "desc": "https://ctyun.cn/act/xirang/deepseek",
     "docsUrl": "state-cloud",
@@ -20602,6 +21058,25 @@
       "hasTextColor": false
     },
     "title": "Substack"
+  },
+  {
+    "color": "#809CC9",
+    "desc": "https://subversion.apache.org",
+    "docsUrl": "subversion",
+    "fullTitle": "Subversion",
+    "group": "service",
+    "id": "Subversion",
+    "param": {
+      "hasAvatar": true,
+      "hasBrand": false,
+      "hasBrandColor": false,
+      "hasColor": true,
+      "hasCombine": false,
+      "hasText": false,
+      "hasTextCn": false,
+      "hasTextColor": false
+    },
+    "title": "Subversion"
   },
   {
     "color": "#000",
@@ -21857,6 +22332,25 @@
       "hasTextColor": false
     },
     "title": "Trakt"
+  },
+  {
+    "color": "#D70008",
+    "desc": "https://transmissionbt.com",
+    "docsUrl": "transmission",
+    "fullTitle": "Transmission",
+    "group": "service",
+    "id": "Transmission",
+    "param": {
+      "hasAvatar": true,
+      "hasBrand": false,
+      "hasBrandColor": false,
+      "hasColor": true,
+      "hasCombine": false,
+      "hasText": false,
+      "hasTextCn": false,
+      "hasTextColor": false
+    },
+    "title": "Transmission"
   },
   {
     "color": "#3EAAAF",
