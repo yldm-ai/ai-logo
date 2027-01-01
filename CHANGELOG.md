@@ -2,6 +2,16 @@
 
 # Changelog
 
+## [1.25.0](https://github.com/yldm-ai/ai-logo/compare/v1.24.0...v1.25.0) (2027-01-01)
+
+### Features
+
+- add 26 command line and server icons ([#69](https://github.com/yldm-ai/ai-logo/issues/69)) ([1402dc7](https://github.com/yldm-ai/ai-logo/commit/1402dc7efc832c0b43a3cd9024e34c420c9c4c23))
+
+### Build
+
+- require NSGo v0.8.0 ([1639a8a](https://github.com/yldm-ai/ai-logo/commit/1639a8a2ede919ce29535ff2b3f13e721a906bd8))
+
 ## [1.24.0](https://github.com/yldm-ai/ai-logo/compare/v1.23.0...v1.24.0) (2026-12-25)
 
 ### Features
