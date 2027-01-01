@@ -1,10 +1,38 @@
 // Export features
 export { rnModelMappings as modelMappings } from "./features/modelConfig";
+export {
+  default as ApacheCouchDB,
+  type CompoundedIcon as ApacheCouchDBProps,
+} from "./icons/ApacheCouchDB";
+export {
+  default as ApacheGroovy,
+  type CompoundedIcon as ApacheGroovyProps,
+} from "./icons/ApacheGroovy";
+export { default as ApacheSolr, type CompoundedIcon as ApacheSolrProps } from "./icons/ApacheSolr";
+export { default as Celery, type CompoundedIcon as CeleryProps } from "./icons/Celery";
+export { default as Crystal, type CompoundedIcon as CrystalProps } from "./icons/Crystal";
+export { default as Fluentd, type CompoundedIcon as FluentdProps } from "./icons/Fluentd";
+export { default as Fortran, type CompoundedIcon as FortranProps } from "./icons/Fortran";
+export { default as Ghostty, type CompoundedIcon as GhosttyProps } from "./icons/Ghostty";
+export { default as Gunicorn, type CompoundedIcon as GunicornProps } from "./icons/Gunicorn";
+export { default as Htop, type CompoundedIcon as HtopProps } from "./icons/Htop";
+export { default as Logstash, type CompoundedIcon as LogstashProps } from "./icons/Logstash";
+export { default as MacPorts, type CompoundedIcon as MacPortsProps } from "./icons/MacPorts";
+export { default as Metro, type CompoundedIcon as MetroProps } from "./icons/Metro";
 export { default as ModelIcon } from "./features/ModelIcon";
 export { default as ModelTag } from "./features/ModelTag";
+export { default as ApacheAnt, type CompoundedIcon as ApacheAntProps } from "./icons/ApacheAnt";
+export { default as Mosquitto, type CompoundedIcon as MosquittoProps } from "./icons/Mosquitto";
+export { default as NATS, type CompoundedIcon as NATSProps } from "./icons/NATS";
+export { default as Nodemon, type CompoundedIcon as NodemonProps } from "./icons/Nodemon";
+export { default as Nushell, type CompoundedIcon as NushellProps } from "./icons/Nushell";
+export { default as Oxc, type CompoundedIcon as OxcProps } from "./icons/Oxc";
+export { default as Perforce, type CompoundedIcon as PerforceProps } from "./icons/Perforce";
+export { default as PM2, type CompoundedIcon as PM2Props } from "./icons/PM2";
 export { default as ProviderCombine } from "./features/ProviderCombine";
 export { rnProviderMappings as providerMappings } from "./features/providerConfig";
 export { RNModelProvider as ModelProvider } from "./features/providerEnum";
+export { default as Apache, type CompoundedIcon as ApacheProps } from "./icons/Apache";
 export { default as ProviderIcon } from "./features/ProviderIcon";
 export { default as Accenture, type CompoundedIcon as AccentureProps } from "./icons/Accenture";
 export { default as Ace, type CompoundedIcon as AceProps } from "./icons/Ace";
@@ -1287,6 +1315,7 @@ export {
 export { default as Raycast, type CompoundedIcon as RaycastProps } from "./icons/Raycast";
 export { default as Razer, type CompoundedIcon as RazerProps } from "./icons/Razer";
 export { default as Razorpay, type CompoundedIcon as RazorpayProps } from "./icons/Razorpay";
+export { default as Rclone, type CompoundedIcon as RcloneProps } from "./icons/Rclone";
 export { default as React, type CompoundedIcon as ReactProps } from "./icons/React";
 export {
   default as ReactHookForm,
@@ -1451,6 +1480,7 @@ export {
   type CompoundedIcon as StackOverflowProps,
 } from "./icons/StackOverflow";
 export { default as Starbucks, type CompoundedIcon as StarbucksProps } from "./icons/Starbucks";
+export { default as Starship, type CompoundedIcon as StarshipProps } from "./icons/Starship";
 export { default as StateCloud, type CompoundedIcon as StateCloudProps } from "./icons/StateCloud";
 export { default as Steam, type CompoundedIcon as SteamProps } from "./icons/Steam";
 export { default as SteamDeck, type CompoundedIcon as SteamDeckProps } from "./icons/SteamDeck";
@@ -1482,6 +1512,7 @@ export {
 } from "./icons/SublimeText";
 export { default as SubModel, type CompoundedIcon as SubModelProps } from "./icons/SubModel";
 export { default as Substack, type CompoundedIcon as SubstackProps } from "./icons/Substack";
+export { default as Subversion, type CompoundedIcon as SubversionProps } from "./icons/Subversion";
 export { default as Suno, type CompoundedIcon as SunoProps } from "./icons/Suno";
 export { default as Supabase, type CompoundedIcon as SupabaseProps } from "./icons/Supabase";
 export { default as Supercell, type CompoundedIcon as SupercellProps } from "./icons/Supercell";
@@ -1566,6 +1597,10 @@ export { default as TPLink, type CompoundedIcon as TPLinkProps } from "./icons/T
 export { default as Trae, type CompoundedIcon as TraeProps } from "./icons/Trae";
 export { default as Traefik, type CompoundedIcon as TraefikProps } from "./icons/Traefik";
 export { default as Trakt, type CompoundedIcon as TraktProps } from "./icons/Trakt";
+export {
+  default as Transmission,
+  type CompoundedIcon as TransmissionProps,
+} from "./icons/Transmission";
 export { default as TravisCI, type CompoundedIcon as TravisCIProps } from "./icons/TravisCI";
 export { default as Trello, type CompoundedIcon as TrelloProps } from "./icons/Trello";
 export {
